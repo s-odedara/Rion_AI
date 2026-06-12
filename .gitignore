@@ -1,0 +1,17 @@
+# Python ignores
+__pycache__/
+*.pyc
+venv/
+env/
+rion_memory.db
+
+# Android ignores
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
