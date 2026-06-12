@@ -5,7 +5,7 @@ import sqlite3
 app = FastAPI()
 
 # Apni API key yahan daalo
-genai.configure(api_key="AQ.Ab8RN6JtuNs6Mn46YVUlC_CoHqOQrVC4ZHMlfONvnCvAs8HgFQ")
+# genai.configure(api_key="API_KEY")
 model = genai.GenerativeModel('gemini-3.5-flash')
 
 # Rion ki Custom Personality
